@@ -1,0 +1,156 @@
+[
+    {
+        "idCliente": 1,
+        "idInstructor": 3,
+        "idVehiculo": 1,
+        "fecha": "2026-07-20",
+        "hora": "13:00",
+        "duracion": "3",
+        "observacion": "Si asistio y es un buen estudiante",
+        "asistencia": "1",
+        "id": 1
+    },
+    {
+        "idCliente": 2,
+        "idInstructor": 3,
+        "idVehiculo": 2,
+        "fecha": "2026-07-20",
+        "hora": "8:00",
+        "duracion": "2",
+        "observacion": "",
+        "asistencia": "",
+        "id": 2
+    },
+    {
+        "idCliente": 1,
+        "idInstructor": 3,
+        "idVehiculo": 1,
+        "fecha": "2026-07-21",
+        "hora": "13:00",
+        "duracion": "3",
+        "observacion": "falto a la clase",
+        "asistencia": "2",
+        "id": 3
+    },
+    {
+        "idCliente": 1,
+        "idInstructor": 3,
+        "idVehiculo": 1,
+        "fecha": "2026-07-18",
+        "hora": "13:00",
+        "duracion": "4",
+        "observacion": "Esta es la obervacion de la cita 4",
+        "asistencia": "1",
+        "id": 4
+    },
+    {
+        "idCliente": 1,
+        "idInstructor": 3,
+        "idVehiculo": 1,
+        "fecha": "2026-07-22",
+        "hora": "12:00",
+        "duracion": "4",
+        "observacion": "",
+        "asistencia": "",
+        "id": 5
+    },
+    {
+        "idCliente": 1,
+        "idInstructor": 3,
+        "idVehiculo": 1,
+        "fecha": "2026-07-20",
+        "hora": "11:00",
+        "duracion": "1",
+        "observacion": "",
+        "asistencia": "",
+        "id": 6
+    },
+    {
+        "idCliente": 1,
+        "idInstructor": 3,
+        "idVehiculo": 1,
+        "fecha": "2026-07-23",
+        "hora": "11:00",
+        "duracion": "2",
+        "observacion": "",
+        "asistencia": "",
+        "id": 7
+    },
+    {
+        "idCliente": 1,
+        "idInstructor": 3,
+        "idVehiculo": 2,
+        "fecha": "2026-07-24",
+        "hora": "7:00",
+        "duracion": "2",
+        "observacion": "",
+        "asistencia": "",
+        "id": 8
+    },
+    {
+        "idCliente": 2,
+        "idInstructor": 3,
+        "idVehiculo": 1,
+        "fecha": "2026-07-24",
+        "hora": "7:00",
+        "duracion": "2",
+        "observacion": "",
+        "asistencia": "",
+        "id": 9
+    },
+    {
+        "idCliente": 1,
+        "idInstructor": 3,
+        "idVehiculo": 2,
+        "fecha": "2026-07-25",
+        "hora": "8:00",
+        "duracion": "2",
+        "observacion": "No asistio a clase",
+        "asistencia": "2",
+        "id": 10
+    },
+    {
+        "idCliente": 7,
+        "idInstructor": 7,
+        "idVehiculo": 6,
+        "fecha": "2026-07-15",
+        "hora": "14:00",
+        "duracion": "2",
+        "observacion": "choco el carro",
+        "asistencia": "1",
+        "id": 11
+    },
+    {
+        "idCliente": 9,
+        "idInstructor": 8,
+        "idVehiculo": 7,
+        "fecha": "2026-07-10",
+        "hora": "9:00",
+        "duracion": "3",
+        "observacion": "llegado tarde a la clase",
+        "asistencia": "1",
+        "id": 12
+    },
+    {
+        "idCliente": 1,
+        "idInstructor": 7,
+        "idVehiculo": 6,
+        "fecha": "2026-07-10",
+        "hora": "9:00",
+        "duracion": "4",
+        "observacion": "",
+        "asistencia": "",
+        "id": 13
+    },
+    {
+        "idCliente": 10,
+        "idInstructor": 3,
+        "idVehiculo": 4,
+        "fecha": "2026-08-01",
+        "hora": "10:00",
+        "duracion": "2",
+        "observacion": "no escucha las indicaciones dadas por el docente",
+        "asistencia": "1",
+        "id": 14
+    }
+]
